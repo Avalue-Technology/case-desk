@@ -76,7 +76,7 @@ def _full(r: tuple[object, ...]) -> Ticket:
 def list_people() -> list[AePerson]:
     q = sql.SQL(
         """SELECT processor_party_name,
-                  COUNT(*) FILTER (WHERE ticket_status = ANY(%s)),
+                  COUNT(*) FILTER (WHERE ticket_status <> %s),
                   COUNT(*)
              FROM {t}
             WHERE COALESCE(processor_party_name, '') <> ''
