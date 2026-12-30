@@ -1,0 +1,67 @@
+{
+  "server": [
+    "BAX-R1U0",
+    "BAX-R2U0",
+    "BAX-R2UA",
+    "HPS-246UTA"
+  ],
+  "box": [
+    "ACS-ADN2C",
+    "AIB-3566",
+    "BMX-T528",
+    "BMX-T820",
+    "EMS-EHL",
+    "EMS-TGL-6LAN",
+    "EPC-EHL-8COM",
+    "EPC-EHL-DIN",
+    "EPS-RPR",
+    "KTC-DAQ11",
+    "MAB-T600",
+    "SLP-WHG",
+    "VMS-CFS-M12",
+    "VMS-CFS-SLIM",
+    "YMT-SIG05"
+  ],
+  "panel": [
+    "CAXA0-WM",
+    "FTC-07WN",
+    "HID-2100",
+    "HID-2334",
+    "MER-CT15",
+    "MER-PN08",
+    "PT58",
+    "RITY-1539",
+    "RITY152",
+    "RITY153",
+    "RiVar-1501",
+    "RiVar-1502"
+  ],
+  "board": [
+    "ACP-3566-PI",
+    "ACP-IMX6POS",
+    "ACP-IMX6POS-B1",
+    "EAX-R680FP",
+    "EEV-EX16-B1",
+    "EEV-EX26",
+    "EMX-ASLP",
+    "EMX-PTLP",
+    "EMX-TGLP",
+    "EMX-TWLP",
+    "REV-SA02",
+    "RX680R"
+  ],
+  "module": [
+    "ESM-APLM",
+    "ESM-RPL",
+    "ESM-RPLC",
+    "OSM-IMX93"
+  ],
+  "device": [
+    "AIR-Lite",
+    "UG-A210",
+    "UG-T130",
+    "UG-T130H",
+    "UG-T320",
+    "UG-T440"
+  ]
+}

@@ -1,0 +1,762 @@
+{
+  "model": "KTC-TCU21",
+  "form_factor": "ETX Carrier",
+  "size_mm": [
+    200,
+    150
+  ],
+  "scale": 4,
+  "margin": 46,
+  "holes_mm": [
+    [
+      5,
+      34
+    ],
+    [
+      195,
+      34
+    ],
+    [
+      5,
+      136
+    ],
+    [
+      195,
+      120
+    ]
+  ],
+  "action_by_kind": {
+    "connector": {
+      "code": "M06",
+      "label": "更換連接器"
+    },
+    "memory": {
+      "code": "M03",
+      "label": "更換記憶體"
+    }
+  },
+  "no_location_actions": [
+    {
+      "code": "M01",
+      "label": "更換主機板",
+      "why": "換的是整塊板，沒有「哪個位置」可言"
+    },
+    {
+      "code": "M02",
+      "label": "更換電源",
+      "why": "料件是外接變壓器／ATX 電源供應器，根本不在板上"
+    }
+  ],
+  "keepouts_mm": [
+    {
+      "owner": [
+        "DIMM1",
+        "MOD1"
+      ],
+      "box": [
+        96,
+        85,
+        60,
+        26
+      ],
+      "why": "SO-DIMM 模組插進去是平躺的，往下折佔 26mm 板面。"
+    },
+    {
+      "owner": [
+        "J16"
+      ],
+      "box": [
+        173,
+        55,
+        27,
+        30
+      ],
+      "why": "半長 Mini-PCIe 卡插進去是平躺的，往右折佔 27mm 板面。"
+    }
+  ],
+  "codes_by_spot": {
+    "J2": [
+      "TB01",
+      "TB02",
+      "TB03",
+      "TB31"
+    ],
+    "J3": [
+      "TB01",
+      "TB02",
+      "TB03",
+      "TB31"
+    ],
+    "J4": [
+      "TC21"
+    ],
+    "J5": [
+      "TC61",
+      "TC62",
+      "TC63"
+    ],
+    "J6": [
+      "TC11"
+    ],
+    "J7": [
+      "T821",
+      "T822",
+      "T831"
+    ],
+    "J8": [
+      "T721",
+      "T722",
+      "T723"
+    ],
+    "J9": [
+      "TG41"
+    ],
+    "J10": [
+      "T6C3"
+    ],
+    "J11": [
+      "TC41"
+    ],
+    "J12": [
+      "T811",
+      "T812"
+    ],
+    "J13": [
+      "TG41"
+    ],
+    "J14": [
+      "T6A1"
+    ],
+    "J15": [
+      "TC11"
+    ],
+    "J16": [
+      "T6C4"
+    ],
+    "J17": [
+      "TD11",
+      "TD14"
+    ],
+    "J18": [
+      "T611",
+      "T613"
+    ],
+    "J19": [
+      "T611",
+      "T613"
+    ],
+    "DIMM1": [
+      "T116",
+      "T117",
+      "T118",
+      "TG31"
+    ]
+  },
+  "target_counts": {},
+  "parts": [
+    {
+      "ref": "J1",
+      "sym": "dcin",
+      "name": "DC Input 24V",
+      "mm": [
+        8,
+        0
+      ],
+      "size_mm": [
+        13,
+        13
+      ],
+      "kind": "connector",
+      "spec": "DC JACK 4P"
+    },
+    {
+      "ref": "J2",
+      "sym": "m12x",
+      "name": "LAN Port 1 (M12)",
+      "mm": [
+        27,
+        0
+      ],
+      "size_mm": [
+        18,
+        18
+      ],
+      "kind": "connector",
+      "spec": "M12 X-CODED 8P"
+    },
+    {
+      "ref": "J3",
+      "sym": "m12x",
+      "name": "LAN Port 2 (M12)",
+      "mm": [
+        50,
+        0
+      ],
+      "size_mm": [
+        18,
+        18
+      ],
+      "kind": "connector",
+      "spec": "M12 X-CODED 8P"
+    },
+    {
+      "ref": "J4",
+      "sym": "m12b",
+      "name": "RS-485 Fieldbus (M12)",
+      "mm": [
+        73,
+        0
+      ],
+      "size_mm": [
+        18,
+        18
+      ],
+      "kind": "connector",
+      "spec": "M12 B-CODED 5P"
+    },
+    {
+      "ref": "J5",
+      "sym": "usba",
+      "name": "USB 2.0 ×2",
+      "mm": [
+        97,
+        0
+      ],
+      "size_mm": [
+        14,
+        17
+      ],
+      "kind": "connector",
+      "spec": "USB-A x2"
+    },
+    {
+      "ref": "J6",
+      "sym": "db9",
+      "name": "COM Port 1",
+      "mm": [
+        116,
+        0
+      ],
+      "size_mm": [
+        17,
+        12
+      ],
+      "kind": "connector",
+      "spec": "D-SUB 9"
+    },
+    {
+      "ref": "J7",
+      "sym": "jack",
+      "name": "Line Out / Mic",
+      "mm": [
+        138,
+        0
+      ],
+      "size_mm": [
+        19,
+        12
+      ],
+      "kind": "connector",
+      "spec": "PHONE JACK"
+    },
+    {
+      "ref": "J8",
+      "sym": "vga",
+      "name": "VGA Output",
+      "mm": [
+        162,
+        0
+      ],
+      "size_mm": [
+        30.8,
+        12.5
+      ],
+      "kind": "connector",
+      "spec": "D-SUB 15"
+    },
+    {
+      "ref": "MOD1",
+      "sym": "etx",
+      "name": "ETX CPU Module",
+      "mm": [
+        46,
+        30
+      ],
+      "size_mm": [
+        114,
+        95
+      ],
+      "fixed": true
+    },
+    {
+      "ref": "HS1",
+      "sym": "heatsink",
+      "name": "Heatsink",
+      "mm": [
+        52,
+        42
+      ],
+      "size_mm": [
+        38,
+        38
+      ],
+      "fixed": true,
+      "on": "MOD1"
+    },
+    {
+      "ref": "U1",
+      "sym": "soc",
+      "name": "CPU",
+      "mm": [
+        58,
+        48
+      ],
+      "size_mm": [
+        26,
+        26
+      ],
+      "fixed": true,
+      "on": "MOD1"
+    },
+    {
+      "ref": "U5",
+      "sym": "ram",
+      "name": "Onboard RAM 1",
+      "mm": [
+        104,
+        46
+      ],
+      "size_mm": [
+        8,
+        12
+      ],
+      "fixed": true,
+      "on": "MOD1"
+    },
+    {
+      "ref": "U6",
+      "sym": "ram",
+      "name": "Onboard RAM 2",
+      "mm": [
+        116,
+        46
+      ],
+      "size_mm": [
+        8,
+        12
+      ],
+      "fixed": true,
+      "on": "MOD1"
+    },
+    {
+      "ref": "U7",
+      "sym": "ram",
+      "name": "Onboard RAM 3",
+      "mm": [
+        128,
+        46
+      ],
+      "size_mm": [
+        8,
+        12
+      ],
+      "fixed": true,
+      "on": "MOD1"
+    },
+    {
+      "ref": "U8",
+      "sym": "ram",
+      "name": "Onboard RAM 4",
+      "mm": [
+        140,
+        46
+      ],
+      "size_mm": [
+        8,
+        12
+      ],
+      "fixed": true,
+      "on": "MOD1"
+    },
+    {
+      "ref": "U2",
+      "sym": "soic8",
+      "name": "BIOS Flash",
+      "mm": [
+        106,
+        65
+      ],
+      "size_mm": [
+        6,
+        5
+      ],
+      "fixed": true,
+      "on": "MOD1"
+    },
+    {
+      "ref": "U9",
+      "sym": "qfp",
+      "name": "Chipset",
+      "mm": [
+        134,
+        62
+      ],
+      "size_mm": [
+        12,
+        12
+      ],
+      "fixed": true,
+      "on": "MOD1"
+    },
+    {
+      "ref": "DIMM1",
+      "sym": "sodimm",
+      "name": "Memory Slot",
+      "mm": [
+        96,
+        80
+      ],
+      "size_mm": [
+        60,
+        5
+      ],
+      "kind": "memory",
+      "spec": "SO-DIMM",
+      "on": "MOD1"
+    },
+    {
+      "ref": "PS1",
+      "sym": "dcdc",
+      "name": "Isolated DC-DC Converter",
+      "mm": [
+        10,
+        42
+      ],
+      "size_mm": [
+        26,
+        26
+      ],
+      "fixed": true
+    },
+    {
+      "ref": "Q1",
+      "sym": "mosfet",
+      "name": "Power MOSFET 1",
+      "mm": [
+        10,
+        74
+      ],
+      "size_mm": [
+        6.5,
+        3.5
+      ],
+      "fixed": true
+    },
+    {
+      "ref": "Q2",
+      "sym": "mosfet",
+      "name": "Power MOSFET 2",
+      "mm": [
+        20,
+        74
+      ],
+      "size_mm": [
+        6.5,
+        3.5
+      ],
+      "fixed": true
+    },
+    {
+      "ref": "Q3",
+      "sym": "mosfet",
+      "name": "Power MOSFET 3",
+      "mm": [
+        30,
+        74
+      ],
+      "size_mm": [
+        6.5,
+        3.5
+      ],
+      "fixed": true
+    },
+    {
+      "ref": "L1",
+      "sym": "inductor",
+      "name": "Inductor 1",
+      "mm": [
+        10,
+        82
+      ],
+      "size_mm": [
+        8,
+        8
+      ],
+      "fixed": true
+    },
+    {
+      "ref": "L2",
+      "sym": "inductor",
+      "name": "Inductor 2",
+      "mm": [
+        22,
+        82
+      ],
+      "size_mm": [
+        8,
+        8
+      ],
+      "fixed": true
+    },
+    {
+      "ref": "C1",
+      "sym": "ecap",
+      "name": "Output Capacitor 1",
+      "mm": [
+        10,
+        94
+      ],
+      "size_mm": [
+        9,
+        9
+      ],
+      "fixed": true
+    },
+    {
+      "ref": "C2",
+      "sym": "ecap",
+      "name": "Output Capacitor 2",
+      "mm": [
+        22,
+        94
+      ],
+      "size_mm": [
+        9,
+        9
+      ],
+      "fixed": true
+    },
+    {
+      "ref": "U3",
+      "sym": "qfp",
+      "name": "LAN Transceiver",
+      "mm": [
+        30,
+        26
+      ],
+      "size_mm": [
+        9,
+        9
+      ],
+      "fixed": true
+    },
+    {
+      "ref": "U10",
+      "sym": "qfp",
+      "name": "Audio Codec",
+      "mm": [
+        14,
+        111
+      ],
+      "size_mm": [
+        9,
+        9
+      ],
+      "fixed": true
+    },
+    {
+      "ref": "J9",
+      "sym": "hdr2x3",
+      "name": "Setting Jumper",
+      "mm": [
+        29,
+        113
+      ],
+      "size_mm": [
+        7.6,
+        5
+      ],
+      "kind": "connector",
+      "spec": "PH 3Px2 2.54"
+    },
+    {
+      "ref": "BT1",
+      "sym": "battery",
+      "name": "CMOS Battery Holder",
+      "mm": [
+        168,
+        24
+      ],
+      "size_mm": [
+        20,
+        20
+      ],
+      "fixed": true
+    },
+    {
+      "ref": "J16",
+      "sym": "mpcie",
+      "name": "Mini-PCIe",
+      "mm": [
+        167,
+        55
+      ],
+      "size_mm": [
+        6,
+        30
+      ],
+      "kind": "connector",
+      "spec": "MINI-PCIE",
+      "rot": 90
+    },
+    {
+      "ref": "U4",
+      "sym": "qfp",
+      "name": "Super I/O",
+      "mm": [
+        170,
+        94
+      ],
+      "size_mm": [
+        11,
+        11
+      ],
+      "fixed": true
+    },
+    {
+      "ref": "J17",
+      "sym": "batconn",
+      "name": "Backup Battery Connector",
+      "mm": [
+        168,
+        115
+      ],
+      "size_mm": [
+        8,
+        4
+      ],
+      "kind": "connector",
+      "spec": "PH 3Px1 2.0"
+    },
+    {
+      "ref": "J18",
+      "sym": "satapwr",
+      "name": "SATA Power",
+      "mm": [
+        164,
+        128
+      ],
+      "size_mm": [
+        20.3,
+        6.3
+      ],
+      "kind": "connector",
+      "spec": "SATA PWR"
+    },
+    {
+      "ref": "J10",
+      "sym": "hdr2x4",
+      "name": "SD/MMC Module Header",
+      "mm": [
+        110,
+        142
+      ],
+      "size_mm": [
+        8,
+        4
+      ],
+      "kind": "connector",
+      "spec": "PH 4Px2 2.0"
+    },
+    {
+      "ref": "J11",
+      "sym": "hdr2x13",
+      "name": "LPT Printer Port",
+      "mm": [
+        76,
+        142
+      ],
+      "size_mm": [
+        26,
+        4
+      ],
+      "kind": "connector",
+      "spec": "PH 13Px2 2.0"
+    },
+    {
+      "ref": "J12",
+      "sym": "hdr2x5",
+      "name": "Audio Header",
+      "mm": [
+        127,
+        141.5
+      ],
+      "size_mm": [
+        12.7,
+        5
+      ],
+      "kind": "connector",
+      "spec": "PH 5Px2 2.54"
+    },
+    {
+      "ref": "J13",
+      "sym": "hdr2x5",
+      "name": "Front Panel Header",
+      "mm": [
+        56,
+        141.5
+      ],
+      "size_mm": [
+        12.7,
+        5
+      ],
+      "kind": "connector",
+      "spec": "PH 5Px2 2.54"
+    },
+    {
+      "ref": "J14",
+      "sym": "hdr1x16",
+      "name": "GPIO Header",
+      "mm": [
+        8,
+        143
+      ],
+      "size_mm": [
+        40.6,
+        2.5
+      ],
+      "kind": "connector",
+      "spec": "PH 16Px1 2.54"
+    },
+    {
+      "ref": "J15",
+      "sym": "hdr1x5",
+      "name": "COM Port 2 Header",
+      "mm": [
+        149,
+        143
+      ],
+      "size_mm": [
+        12.7,
+        2.5
+      ],
+      "kind": "connector",
+      "spec": "PH 5Px1 2.54"
+    },
+    {
+      "ref": "J19",
+      "sym": "sata",
+      "name": "SATA Data",
+      "mm": [
+        170,
+        141
+      ],
+      "size_mm": [
+        14.3,
+        6.3
+      ],
+      "kind": "connector",
+      "spec": "SATA"
+    }
+  ]
+}

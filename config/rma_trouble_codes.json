@@ -1,0 +1,1576 @@
+{
+  "codes": [
+    {
+      "code": "T851",
+      "big_class": "Audio",
+      "small_class": "Buzzer",
+      "desc": "Failed"
+    },
+    {
+      "code": "T861",
+      "big_class": "Audio",
+      "small_class": "function",
+      "desc": "Audio function fail"
+    },
+    {
+      "code": "T811",
+      "big_class": "Audio",
+      "small_class": "Line In",
+      "desc": "No Voice"
+    },
+    {
+      "code": "T812",
+      "big_class": "Audio",
+      "small_class": "Line In",
+      "desc": "Only single (Left/ Right) Voice"
+    },
+    {
+      "code": "T814",
+      "big_class": "Audio",
+      "small_class": "Line In",
+      "desc": "Noise"
+    },
+    {
+      "code": "T821",
+      "big_class": "Audio",
+      "small_class": "Line Out",
+      "desc": "No Voice"
+    },
+    {
+      "code": "T822",
+      "big_class": "Audio",
+      "small_class": "Line Out",
+      "desc": "Only single (Left/ Right) Voice"
+    },
+    {
+      "code": "T824",
+      "big_class": "Audio",
+      "small_class": "Line Out",
+      "desc": "Noise"
+    },
+    {
+      "code": "T831",
+      "big_class": "Audio",
+      "small_class": "MIC",
+      "desc": "Failed"
+    },
+    {
+      "code": "T841",
+      "big_class": "Audio",
+      "small_class": "Speaker",
+      "desc": "No Voice"
+    },
+    {
+      "code": "T842",
+      "big_class": "Audio",
+      "small_class": "Speaker",
+      "desc": "Only single (Left/ Right) Voice"
+    },
+    {
+      "code": "T844",
+      "big_class": "Audio",
+      "small_class": "Speaker",
+      "desc": "Noise"
+    },
+    {
+      "code": "TD11",
+      "big_class": "Battery",
+      "small_class": "Battery",
+      "desc": "Battery Low Power"
+    },
+    {
+      "code": "TD12",
+      "big_class": "Battery",
+      "small_class": "Battery",
+      "desc": "Charge/Discharge Failed"
+    },
+    {
+      "code": "TD13",
+      "big_class": "Battery",
+      "small_class": "Battery",
+      "desc": "Current consumption is too large"
+    },
+    {
+      "code": "TD14",
+      "big_class": "Battery",
+      "small_class": "Battery",
+      "desc": "Battery fail"
+    },
+    {
+      "code": "T114",
+      "big_class": "Booting",
+      "small_class": "bunr-in",
+      "desc": "No boot in burn-in"
+    },
+    {
+      "code": "T115",
+      "big_class": "Booting",
+      "small_class": "bunr-in",
+      "desc": "crash in burn-in"
+    },
+    {
+      "code": "T101",
+      "big_class": "Booting",
+      "small_class": "Failed",
+      "desc": "No Boot"
+    },
+    {
+      "code": "T102",
+      "big_class": "Booting",
+      "small_class": "Failed",
+      "desc": "No Power"
+    },
+    {
+      "code": "T103",
+      "big_class": "Booting",
+      "small_class": "Failed",
+      "desc": "Booting unstable"
+    },
+    {
+      "code": "T104",
+      "big_class": "Booting",
+      "small_class": "Failed",
+      "desc": "Sometimes unable boot up"
+    },
+    {
+      "code": "T105",
+      "big_class": "Booting",
+      "small_class": "Failed",
+      "desc": "Auto shutdown"
+    },
+    {
+      "code": "T106",
+      "big_class": "Booting",
+      "small_class": "Failed",
+      "desc": "Auto boot up for ATX mode; power ATX fail"
+    },
+    {
+      "code": "T107",
+      "big_class": "Booting",
+      "small_class": "Failed",
+      "desc": "Reset repeatedly"
+    },
+    {
+      "code": "T108",
+      "big_class": "Booting",
+      "small_class": "Failed",
+      "desc": "Unable to shutdown normaly"
+    },
+    {
+      "code": "T109",
+      "big_class": "Booting",
+      "small_class": "Failed",
+      "desc": "SMOKING"
+    },
+    {
+      "code": "T110",
+      "big_class": "Booting",
+      "small_class": "Failed",
+      "desc": "On/Off test fail"
+    },
+    {
+      "code": "T111",
+      "big_class": "Booting",
+      "small_class": "Failed",
+      "desc": "Stand by NG"
+    },
+    {
+      "code": "T112",
+      "big_class": "Booting",
+      "small_class": "Failed",
+      "desc": "Error message on the screen"
+    },
+    {
+      "code": "T113",
+      "big_class": "Booting",
+      "small_class": "Failed",
+      "desc": "Beat test crash"
+    },
+    {
+      "code": "T123",
+      "big_class": "Booting",
+      "small_class": "Impedance",
+      "desc": "+12V to ground shorted"
+    },
+    {
+      "code": "T124",
+      "big_class": "Booting",
+      "small_class": "Impedance",
+      "desc": "-12V to ground shorted"
+    },
+    {
+      "code": "T125",
+      "big_class": "Booting",
+      "small_class": "Impedance",
+      "desc": "Short-circuit the measurement"
+    },
+    {
+      "code": "T116",
+      "big_class": "Booting",
+      "small_class": "Memory",
+      "desc": "Memory detect NG with alarm"
+    },
+    {
+      "code": "T117",
+      "big_class": "Booting",
+      "small_class": "Memory",
+      "desc": "Memory size abnormal"
+    },
+    {
+      "code": "T118",
+      "big_class": "Booting",
+      "small_class": "Memory",
+      "desc": "Memory test fail"
+    },
+    {
+      "code": "T131",
+      "big_class": "Booting",
+      "small_class": "Temperature",
+      "desc": "Burn-in test failed"
+    },
+    {
+      "code": "T132",
+      "big_class": "Booting",
+      "small_class": "Temperature",
+      "desc": "Low-temp test failed"
+    },
+    {
+      "code": "T133",
+      "big_class": "Booting",
+      "small_class": "Temperature",
+      "desc": "Wide-temp test failed"
+    },
+    {
+      "code": "T134",
+      "big_class": "Booting",
+      "small_class": "Temperature",
+      "desc": "CPU temp abnormal"
+    },
+    {
+      "code": "T121",
+      "big_class": "Booting",
+      "small_class": "Voltage",
+      "desc": "Measuring voltage abnormal"
+    },
+    {
+      "code": "T122",
+      "big_class": "Booting",
+      "small_class": "Voltage",
+      "desc": "current confumption is too large"
+    },
+    {
+      "code": "TE21",
+      "big_class": "CMOS",
+      "small_class": "CMOS",
+      "desc": "Real time clock error"
+    },
+    {
+      "code": "TE22",
+      "big_class": "CMOS",
+      "small_class": "CMOS",
+      "desc": "CMOS can't be saved"
+    },
+    {
+      "code": "TE23",
+      "big_class": "CMOS",
+      "small_class": "CMOS",
+      "desc": "CMOS detect system temperature, voltage & speed abnormal"
+    },
+    {
+      "code": "TE11",
+      "big_class": "CMOS",
+      "small_class": "CMOS Setup",
+      "desc": "Unable to save settings"
+    },
+    {
+      "code": "TE12",
+      "big_class": "CMOS",
+      "small_class": "CMOS Setup",
+      "desc": "CMOS seeting error"
+    },
+    {
+      "code": "TF51",
+      "big_class": "Device",
+      "small_class": "AGP",
+      "desc": "AGP Failed"
+    },
+    {
+      "code": "T661",
+      "big_class": "Device",
+      "small_class": "CD-ROM",
+      "desc": "CD-ROM Failed"
+    },
+    {
+      "code": "T681",
+      "big_class": "Device",
+      "small_class": "CF Card",
+      "desc": "CF Card Failed"
+    },
+    {
+      "code": "T691",
+      "big_class": "Device",
+      "small_class": "DOC",
+      "desc": "DOC Failed"
+    },
+    {
+      "code": "TF61",
+      "big_class": "Device",
+      "small_class": "ETX",
+      "desc": "ETX Failed"
+    },
+    {
+      "code": "T621",
+      "big_class": "Device",
+      "small_class": "FDD",
+      "desc": "FDD Failed"
+    },
+    {
+      "code": "T6A1",
+      "big_class": "Device",
+      "small_class": "GPIO/DIO",
+      "desc": "GPIO/DIO Failed"
+    },
+    {
+      "code": "T611",
+      "big_class": "Device",
+      "small_class": "HDD",
+      "desc": "HDD Failed"
+    },
+    {
+      "code": "T612",
+      "big_class": "Device",
+      "small_class": "HDD",
+      "desc": "IDE Interface Failed"
+    },
+    {
+      "code": "T613",
+      "big_class": "Device",
+      "small_class": "HDD",
+      "desc": "SATA Interface Failed"
+    },
+    {
+      "code": "TF21",
+      "big_class": "Device",
+      "small_class": "ISA",
+      "desc": "ISA Failed"
+    },
+    {
+      "code": "T6C4",
+      "big_class": "Device",
+      "small_class": "Mini-PCI",
+      "desc": "Mini-PCI fail"
+    },
+    {
+      "code": "T671",
+      "big_class": "Device",
+      "small_class": "Onboard RAM",
+      "desc": "Onboard SRAM/DRAM Failed"
+    },
+    {
+      "code": "TF31",
+      "big_class": "Device",
+      "small_class": "PC/104",
+      "desc": "PC/104 Failed"
+    },
+    {
+      "code": "TF41",
+      "big_class": "Device",
+      "small_class": "PC/104+",
+      "desc": "PC/104+ Failed"
+    },
+    {
+      "code": "TF11",
+      "big_class": "Device",
+      "small_class": "PCI/PCI-E",
+      "desc": "PCI/PCI-E Failed"
+    },
+    {
+      "code": "T6C1",
+      "big_class": "Device",
+      "small_class": "PS2/KB/MS",
+      "desc": "Keyboard Failed"
+    },
+    {
+      "code": "T6C2",
+      "big_class": "Device",
+      "small_class": "PS2/KB/MS",
+      "desc": "Mouse Failed"
+    },
+    {
+      "code": "T6C3",
+      "big_class": "Device",
+      "small_class": "SD/MMC",
+      "desc": "SD/MMC fail"
+    },
+    {
+      "code": "T731",
+      "big_class": "Display",
+      "small_class": "DVI",
+      "desc": "DVI No display"
+    },
+    {
+      "code": "T732",
+      "big_class": "Display",
+      "small_class": "DVI",
+      "desc": "DVI screen abnormal"
+    },
+    {
+      "code": "T733",
+      "big_class": "Display",
+      "small_class": "DVI",
+      "desc": "DVI color abnormal"
+    },
+    {
+      "code": "T761",
+      "big_class": "Display",
+      "small_class": "HDMI",
+      "desc": "HDMI No display"
+    },
+    {
+      "code": "T762",
+      "big_class": "Display",
+      "small_class": "HDMI",
+      "desc": "HDMI screen abnormal"
+    },
+    {
+      "code": "T763",
+      "big_class": "Display",
+      "small_class": "HDMI",
+      "desc": "HDMI color abnormal"
+    },
+    {
+      "code": "T711",
+      "big_class": "Display",
+      "small_class": "LCD/LVDS",
+      "desc": "LCD No display"
+    },
+    {
+      "code": "T712",
+      "big_class": "Display",
+      "small_class": "LCD/LVDS",
+      "desc": "LCD screen abnormal"
+    },
+    {
+      "code": "T713",
+      "big_class": "Display",
+      "small_class": "LCD/LVDS",
+      "desc": "LCD color abnormal"
+    },
+    {
+      "code": "T781",
+      "big_class": "Display",
+      "small_class": "LED",
+      "desc": "Power LED Failed"
+    },
+    {
+      "code": "T782",
+      "big_class": "Display",
+      "small_class": "LED",
+      "desc": "HDD LED Failed"
+    },
+    {
+      "code": "T783",
+      "big_class": "Display",
+      "small_class": "LED",
+      "desc": "LAN/Network LED Failed"
+    },
+    {
+      "code": "T784",
+      "big_class": "Display",
+      "small_class": "LED",
+      "desc": "Digit numeric displays NG"
+    },
+    {
+      "code": "T785",
+      "big_class": "Display",
+      "small_class": "LED",
+      "desc": "Alarm indicator LED Failed"
+    },
+    {
+      "code": "T751",
+      "big_class": "Display",
+      "small_class": "S-Video",
+      "desc": "S-Video Abnormal"
+    },
+    {
+      "code": "T771",
+      "big_class": "Display",
+      "small_class": "Touch Pannel",
+      "desc": "No touch"
+    },
+    {
+      "code": "T772",
+      "big_class": "Display",
+      "small_class": "Touch Pannel",
+      "desc": "Unable to positioning"
+    },
+    {
+      "code": "T773",
+      "big_class": "Display",
+      "small_class": "Touch Pannel",
+      "desc": "Cursor offset"
+    },
+    {
+      "code": "T774",
+      "big_class": "Display",
+      "small_class": "Touch Pannel",
+      "desc": "panel display abnormal"
+    },
+    {
+      "code": "T741",
+      "big_class": "Display",
+      "small_class": "TV",
+      "desc": "TV No display"
+    },
+    {
+      "code": "T742",
+      "big_class": "Display",
+      "small_class": "TV",
+      "desc": "TV screen abnormal"
+    },
+    {
+      "code": "T743",
+      "big_class": "Display",
+      "small_class": "TV",
+      "desc": "TV color abnormal"
+    },
+    {
+      "code": "T721",
+      "big_class": "Display",
+      "small_class": "VGA",
+      "desc": "VGA No display"
+    },
+    {
+      "code": "T722",
+      "big_class": "Display",
+      "small_class": "VGA",
+      "desc": "VGA screen abnormal"
+    },
+    {
+      "code": "T723",
+      "big_class": "Display",
+      "small_class": "VGA",
+      "desc": "VGA color abnormal"
+    },
+    {
+      "code": "T791",
+      "big_class": "Display",
+      "small_class": "Webcam",
+      "desc": "Webcam screen abnormal"
+    },
+    {
+      "code": "T792",
+      "big_class": "Display",
+      "small_class": "Webcam",
+      "desc": "Abnormal"
+    },
+    {
+      "code": "T911",
+      "big_class": "FAN",
+      "small_class": "CPU FAN",
+      "desc": "FAN Failed"
+    },
+    {
+      "code": "T912",
+      "big_class": "FAN",
+      "small_class": "CPU FAN",
+      "desc": "FaN noise"
+    },
+    {
+      "code": "T921",
+      "big_class": "FAN",
+      "small_class": "System FAN",
+      "desc": "FAN Failed"
+    },
+    {
+      "code": "T922",
+      "big_class": "FAN",
+      "small_class": "System FAN",
+      "desc": "FaN noise"
+    },
+    {
+      "code": "T201",
+      "big_class": "Hang",
+      "small_class": "Failed",
+      "desc": "Hang without Display"
+    },
+    {
+      "code": "T202",
+      "big_class": "Hang",
+      "small_class": "Failed",
+      "desc": "Hang with Display"
+    },
+    {
+      "code": "TZ11",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Wrong parts"
+    },
+    {
+      "code": "TZ12",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Parts floating"
+    },
+    {
+      "code": "TZ13",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Parts damage"
+    },
+    {
+      "code": "TZ14",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Parts damage/hit/ loss"
+    },
+    {
+      "code": "TZ15",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Polarity reverse"
+    },
+    {
+      "code": "TZ16",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Parts loss"
+    },
+    {
+      "code": "TZ17",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Parts excess"
+    },
+    {
+      "code": "TZ18",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Polarity reverse"
+    },
+    {
+      "code": "TZ19",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Parts scratch"
+    },
+    {
+      "code": "TZ1A",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Dirty on golden finger"
+    },
+    {
+      "code": "TZ1B",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Flux remain"
+    },
+    {
+      "code": "TZ1C",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Pin folding"
+    },
+    {
+      "code": "TZ1D",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Pin folding"
+    },
+    {
+      "code": "TZ1E",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "PIN short"
+    },
+    {
+      "code": "TZ1F",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "PIN long"
+    },
+    {
+      "code": "TZ1G",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Screw loose"
+    },
+    {
+      "code": "TZ1H",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "No screw"
+    },
+    {
+      "code": "TZ1I",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Screw loose"
+    },
+    {
+      "code": "TZ1J",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Wrong screw"
+    },
+    {
+      "code": "TZ1K",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Wrong bracket"
+    },
+    {
+      "code": "TZ1L",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Bracket ass'y mistake"
+    },
+    {
+      "code": "TZ1M",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "No glue"
+    },
+    {
+      "code": "TZ1N",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Circuit open"
+    },
+    {
+      "code": "TZ1O",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Wrong jumper setting"
+    },
+    {
+      "code": "TZ1P",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Wrong switch setting"
+    },
+    {
+      "code": "TZ1Q",
+      "big_class": "Inspection",
+      "small_class": "Assembly",
+      "desc": "Scratch"
+    },
+    {
+      "code": "TZ31",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "Abnormal remains"
+    },
+    {
+      "code": "TZ32",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "Abnormal remains"
+    },
+    {
+      "code": "TZ33",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "Golden fingers NG"
+    },
+    {
+      "code": "TZ34",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "PCB burned"
+    },
+    {
+      "code": "TZ35",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "PCB bending"
+    },
+    {
+      "code": "TZ36",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "PCB damage"
+    },
+    {
+      "code": "TZ37",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "Copper"
+    },
+    {
+      "code": "TZ38",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "Dim stamp"
+    },
+    {
+      "code": "TZ39",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "Parts mark"
+    },
+    {
+      "code": "TZ3A",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "Pcb mark"
+    },
+    {
+      "code": "TZ3B",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "Label damage"
+    },
+    {
+      "code": "TZ3C",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "Label blurred"
+    },
+    {
+      "code": "TZ3D",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "PCB outside NG"
+    },
+    {
+      "code": "TZ3E",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "Components surface suffers injury"
+    },
+    {
+      "code": "TZ3F",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "Components burned"
+    },
+    {
+      "code": "TZ3G",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "Components change by customer"
+    },
+    {
+      "code": "TZ50",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "BGA PAD was defect"
+    },
+    {
+      "code": "TZ51",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "connect broken"
+    },
+    {
+      "code": "TZ52",
+      "big_class": "Inspection",
+      "small_class": "Material/Component",
+      "desc": "PCB burn in burn-in"
+    },
+    {
+      "code": "TZ41",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "B/I label loss"
+    },
+    {
+      "code": "TZ42",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "Stamp loss"
+    },
+    {
+      "code": "TZ43",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "Label loss"
+    },
+    {
+      "code": "TZ44",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "BIOS label loss"
+    },
+    {
+      "code": "TZ45",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "CE label loss"
+    },
+    {
+      "code": "TZ46",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "Fun./T PASS label"
+    },
+    {
+      "code": "TZ47",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "Barcode loss"
+    },
+    {
+      "code": "TZ48",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "ID label loss"
+    },
+    {
+      "code": "TZ49",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "Laser label lost"
+    },
+    {
+      "code": "TZ4A",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "Carton label loss"
+    },
+    {
+      "code": "TZ4B",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "Label lost"
+    },
+    {
+      "code": "TZ4C",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "Other label loss"
+    },
+    {
+      "code": "TZ4D",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "Accessary loss"
+    },
+    {
+      "code": "TZ4E",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "User's note mistake"
+    },
+    {
+      "code": "TZ4F",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "Manual mistake"
+    },
+    {
+      "code": "TZ4G",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "Disk driver mistake"
+    },
+    {
+      "code": "TZ4H",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "Cable mistake"
+    },
+    {
+      "code": "TZ4I",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "PCB version mistake"
+    },
+    {
+      "code": "TZ4J",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "Packing mistake"
+    },
+    {
+      "code": "TZ4K",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "Accessary mistake"
+    },
+    {
+      "code": "TZ4L",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "Packing"
+    },
+    {
+      "code": "TZ4M",
+      "big_class": "Inspection",
+      "small_class": "Mistake/Lose",
+      "desc": "Others"
+    },
+    {
+      "code": "TZ61",
+      "big_class": "Inspection",
+      "small_class": "Other",
+      "desc": "Appearance defect"
+    },
+    {
+      "code": "TZ21",
+      "big_class": "Inspection",
+      "small_class": "Soldering",
+      "desc": "Tin contaminated"
+    },
+    {
+      "code": "TZ22",
+      "big_class": "Inspection",
+      "small_class": "Soldering",
+      "desc": "Soldering broken"
+    },
+    {
+      "code": "TZ23",
+      "big_class": "Inspection",
+      "small_class": "Soldering",
+      "desc": "Solder cone"
+    },
+    {
+      "code": "TZ24",
+      "big_class": "Inspection",
+      "small_class": "Soldering",
+      "desc": "Empty solder"
+    },
+    {
+      "code": "TZ25",
+      "big_class": "Inspection",
+      "small_class": "Soldering",
+      "desc": "Solder ball"
+    },
+    {
+      "code": "TZ26",
+      "big_class": "Inspection",
+      "small_class": "Soldering",
+      "desc": "Solder unfilled"
+    },
+    {
+      "code": "TZ27",
+      "big_class": "Inspection",
+      "small_class": "Soldering",
+      "desc": "Solder bridge"
+    },
+    {
+      "code": "TZ28",
+      "big_class": "Inspection",
+      "small_class": "Soldering",
+      "desc": "Cold solder"
+    },
+    {
+      "code": "TZ29",
+      "big_class": "Inspection",
+      "small_class": "Soldering",
+      "desc": "Over solder"
+    },
+    {
+      "code": "TZ2A",
+      "big_class": "Inspection",
+      "small_class": "Soldering",
+      "desc": "Solder splash"
+    },
+    {
+      "code": "TZ2B",
+      "big_class": "Inspection",
+      "small_class": "Soldering",
+      "desc": "Solder spattered"
+    },
+    {
+      "code": "TZ2C",
+      "big_class": "Inspection",
+      "small_class": "Soldering",
+      "desc": "PIN hole"
+    },
+    {
+      "code": "TZ2D",
+      "big_class": "Inspection",
+      "small_class": "Soldering",
+      "desc": "Solder pinhole"
+    },
+    {
+      "code": "TZ2E",
+      "big_class": "Inspection",
+      "small_class": "Soldering",
+      "desc": "Parts tilt"
+    },
+    {
+      "code": "TZ2F",
+      "big_class": "Inspection",
+      "small_class": "Soldering",
+      "desc": "Parts shift"
+    },
+    {
+      "code": "TZ2G",
+      "big_class": "Inspection",
+      "small_class": "Soldering",
+      "desc": "Lead shift"
+    },
+    {
+      "code": "TZ2H",
+      "big_class": "Inspection",
+      "small_class": "Soldering",
+      "desc": "Solder short"
+    },
+    {
+      "code": "TB01",
+      "big_class": "LAN",
+      "small_class": "Connection Failed",
+      "desc": "10/100 Mbps Failed"
+    },
+    {
+      "code": "TB02",
+      "big_class": "LAN",
+      "small_class": "Connection Failed",
+      "desc": "1 Gbps Failed"
+    },
+    {
+      "code": "TB03",
+      "big_class": "LAN",
+      "small_class": "Connection Failed",
+      "desc": "NO LAN device"
+    },
+    {
+      "code": "TB31",
+      "big_class": "LAN",
+      "small_class": "Ethernet",
+      "desc": "Ethernet function fail"
+    },
+    {
+      "code": "TB21",
+      "big_class": "LAN",
+      "small_class": "ID Programming",
+      "desc": "ID programming failed"
+    },
+    {
+      "code": "T301",
+      "big_class": "OS",
+      "small_class": "Failed",
+      "desc": "Hang while entering OS"
+    },
+    {
+      "code": "T302",
+      "big_class": "OS",
+      "small_class": "Failed",
+      "desc": "OS screen abnormal"
+    },
+    {
+      "code": "T303",
+      "big_class": "OS",
+      "small_class": "Failed",
+      "desc": "OS other abnormal"
+    },
+    {
+      "code": "T304",
+      "big_class": "OS",
+      "small_class": "Failed",
+      "desc": "cannot run into OS"
+    },
+    {
+      "code": "TH51",
+      "big_class": "Other",
+      "small_class": "CCD",
+      "desc": "CCD (camara) fail"
+    },
+    {
+      "code": "TH71",
+      "big_class": "Other",
+      "small_class": "Dviver",
+      "desc": "Driver installation fail"
+    },
+    {
+      "code": "TH11",
+      "big_class": "Other",
+      "small_class": "IC programing",
+      "desc": "IC programing Failed"
+    },
+    {
+      "code": "TH21",
+      "big_class": "Other",
+      "small_class": "Modem",
+      "desc": "Modem Dailing failed"
+    },
+    {
+      "code": "TH41",
+      "big_class": "Other",
+      "small_class": "NPF",
+      "desc": "No problem found"
+    },
+    {
+      "code": "TH31",
+      "big_class": "Other",
+      "small_class": "Rework",
+      "desc": "Rework request"
+    },
+    {
+      "code": "TH61",
+      "big_class": "Other",
+      "small_class": "SD/MMC",
+      "desc": "SD/MMC fail"
+    },
+    {
+      "code": "TC11",
+      "big_class": "Port",
+      "small_class": "COM PORT",
+      "desc": "COM PORT failed"
+    },
+    {
+      "code": "TC71",
+      "big_class": "Port",
+      "small_class": "Fiber",
+      "desc": "Communction Faild"
+    },
+    {
+      "code": "TC51",
+      "big_class": "Port",
+      "small_class": "Game",
+      "desc": "Game Port Failed"
+    },
+    {
+      "code": "TC91",
+      "big_class": "Port",
+      "small_class": "IEEE 1394",
+      "desc": "IEEE 1394 Failed"
+    },
+    {
+      "code": "TC41",
+      "big_class": "Port",
+      "small_class": "Printer",
+      "desc": "LPT Failed"
+    },
+    {
+      "code": "TC21",
+      "big_class": "Port",
+      "small_class": "Serial - 232/422/485",
+      "desc": "RS 232/422/485 failed"
+    },
+    {
+      "code": "TC61",
+      "big_class": "Port",
+      "small_class": "USB",
+      "desc": "USB1 Failed"
+    },
+    {
+      "code": "TC62",
+      "big_class": "Port",
+      "small_class": "USB",
+      "desc": "USB1 Failed"
+    },
+    {
+      "code": "TC63",
+      "big_class": "Port",
+      "small_class": "USB",
+      "desc": "USB function Failed"
+    },
+    {
+      "code": "TC81",
+      "big_class": "Port",
+      "small_class": "Wireless",
+      "desc": "ANT Failed"
+    },
+    {
+      "code": "TC82",
+      "big_class": "Port",
+      "small_class": "Wireless",
+      "desc": "Wireless network fail"
+    },
+    {
+      "code": "TA01",
+      "big_class": "Remote control",
+      "small_class": "Remo-con",
+      "desc": "Remocon function test failed"
+    },
+    {
+      "code": "T521",
+      "big_class": "Setting/Compatibility",
+      "small_class": "BIOS",
+      "desc": "BIOS Failed"
+    },
+    {
+      "code": "T511",
+      "big_class": "Setting/Compatibility",
+      "small_class": "BIOS Version",
+      "desc": "Wrong Version"
+    },
+    {
+      "code": "T541",
+      "big_class": "Setting/Compatibility",
+      "small_class": "BootLoad Version",
+      "desc": "Wrong Version"
+    },
+    {
+      "code": "T561",
+      "big_class": "Setting/Compatibility",
+      "small_class": "Compatibility",
+      "desc": "Compatibility issue"
+    },
+    {
+      "code": "T551",
+      "big_class": "Setting/Compatibility",
+      "small_class": "CPU",
+      "desc": "CPU frequency wrong"
+    },
+    {
+      "code": "T531",
+      "big_class": "Setting/Compatibility",
+      "small_class": "E/EE-PROM",
+      "desc": "Wrong Version"
+    },
+    {
+      "code": "T572",
+      "big_class": "Setting/Compatibility",
+      "small_class": "firmware",
+      "desc": "firmware flash fail"
+    },
+    {
+      "code": "T571",
+      "big_class": "Setting/Compatibility",
+      "small_class": "Resolution",
+      "desc": "failure using panel to configure server"
+    },
+    {
+      "code": "TSA6",
+      "big_class": "sheet metal",
+      "small_class": "color",
+      "desc": "Extrude tap defect"
+    },
+    {
+      "code": "TSA7",
+      "big_class": "sheet metal",
+      "small_class": "color",
+      "desc": "Deckle edge"
+    },
+    {
+      "code": "TSA8",
+      "big_class": "sheet metal",
+      "small_class": "form",
+      "desc": "Dimension NG"
+    },
+    {
+      "code": "TSA9",
+      "big_class": "sheet metal",
+      "small_class": "form",
+      "desc": "Conduct paint NG"
+    },
+    {
+      "code": "TSAA",
+      "big_class": "sheet metal",
+      "small_class": "form",
+      "desc": "Spot"
+    },
+    {
+      "code": "TSAB",
+      "big_class": "sheet metal",
+      "small_class": "size",
+      "desc": "Dimension NG"
+    },
+    {
+      "code": "TSAC",
+      "big_class": "sheet metal",
+      "small_class": "size",
+      "desc": "Consign parts NG"
+    },
+    {
+      "code": "TSAD",
+      "big_class": "sheet metal",
+      "small_class": "size",
+      "desc": "cable are not connected correctly"
+    },
+    {
+      "code": "TSAE",
+      "big_class": "sheet metal",
+      "small_class": "size",
+      "desc": "material not qualified"
+    },
+    {
+      "code": "TSAF",
+      "big_class": "sheet metal",
+      "small_class": "size",
+      "desc": "Touch screen"
+    },
+    {
+      "code": "TSAG",
+      "big_class": "sheet metal",
+      "small_class": "size",
+      "desc": "Display Port not function"
+    },
+    {
+      "code": "TSAH",
+      "big_class": "sheet metal",
+      "small_class": "size",
+      "desc": "image / firmware error"
+    },
+    {
+      "code": "TSAJ",
+      "big_class": "sheet metal",
+      "small_class": "size",
+      "desc": "WIFI Module Fail"
+    },
+    {
+      "code": "TSAK",
+      "big_class": "sheet metal",
+      "small_class": "size",
+      "desc": "3G WIFI Module Fail"
+    },
+    {
+      "code": "TSAL",
+      "big_class": "sheet metal",
+      "small_class": "size",
+      "desc": "SIM Card Module Fail"
+    },
+    {
+      "code": "TSAM",
+      "big_class": "sheet metal",
+      "small_class": "size",
+      "desc": "transformer (adapter) fail"
+    },
+    {
+      "code": "TG11",
+      "big_class": "Socket",
+      "small_class": "CPU Socket",
+      "desc": "CPU Socket Failed"
+    },
+    {
+      "code": "TG21",
+      "big_class": "Socket",
+      "small_class": "DIMM",
+      "desc": "DIMM Socket Failed"
+    },
+    {
+      "code": "TG51",
+      "big_class": "Socket",
+      "small_class": "Fuse",
+      "desc": "Fuse blown"
+    },
+    {
+      "code": "TG41",
+      "big_class": "Socket",
+      "small_class": "Other Socket",
+      "desc": "Other Socket Failed"
+    },
+    {
+      "code": "TG31",
+      "big_class": "Socket",
+      "small_class": "SODIMM",
+      "desc": "SODIMM Socket Failed"
+    },
+    {
+      "code": "T411",
+      "big_class": "Switch",
+      "small_class": "Power SW",
+      "desc": "Power SW no action"
+    },
+    {
+      "code": "T421",
+      "big_class": "Switch",
+      "small_class": "Reset SW",
+      "desc": "Reset SW no action"
+    },
+    {
+      "code": "T432",
+      "big_class": "Switch",
+      "small_class": "standy by",
+      "desc": "standy by NG"
+    },
+    {
+      "code": "T431",
+      "big_class": "Switch",
+      "small_class": "Watch dog",
+      "desc": "Watch dog NG"
+    },
+    {
+      "code": "TSA1",
+      "big_class": "System",
+      "small_class": "Assembly",
+      "desc": "Gape"
+    },
+    {
+      "code": "TSA2",
+      "big_class": "System",
+      "small_class": "Assembly",
+      "desc": "Deformed"
+    },
+    {
+      "code": "TSA3",
+      "big_class": "System",
+      "small_class": "Assembly",
+      "desc": "Painting NG"
+    },
+    {
+      "code": "TSA4",
+      "big_class": "System",
+      "small_class": "Assembly",
+      "desc": "Printing NG"
+    },
+    {
+      "code": "TSA5",
+      "big_class": "System",
+      "small_class": "Assembly",
+      "desc": "Rivet NG"
+    },
+    {
+      "code": "TST6",
+      "big_class": "System Device",
+      "small_class": "Barcode Scanner",
+      "desc": "Barcode Scanner Function failed"
+    },
+    {
+      "code": "TST7",
+      "big_class": "System Device",
+      "small_class": "Bluetooth",
+      "desc": "Bluetooth Function failed"
+    },
+    {
+      "code": "TST2",
+      "big_class": "System Device",
+      "small_class": "Finger Print",
+      "desc": "Finger Print Function failed"
+    },
+    {
+      "code": "TST1",
+      "big_class": "System Device",
+      "small_class": "GPRS Modem",
+      "desc": "GPRS Modem Function failed"
+    },
+    {
+      "code": "TSTB",
+      "big_class": "System Device",
+      "small_class": "Handset",
+      "desc": "Handset Function Failed"
+    },
+    {
+      "code": "TST9",
+      "big_class": "System Device",
+      "small_class": "KeyPad Buttom",
+      "desc": "KeyPad Buttom Function failed"
+    },
+    {
+      "code": "TST3",
+      "big_class": "System Device",
+      "small_class": "Magstripe Reader",
+      "desc": "Magstripe Reader Function failed"
+    },
+    {
+      "code": "TST5",
+      "big_class": "System Device",
+      "small_class": "RFID",
+      "desc": "RFID card Function failed"
+    },
+    {
+      "code": "TST4",
+      "big_class": "System Device",
+      "small_class": "Smart card Reader",
+      "desc": "Smart card Reader Function failed"
+    },
+    {
+      "code": "TSTA",
+      "big_class": "System Device",
+      "small_class": "Thermal Prtinter",
+      "desc": "Thermal Prtinter Function failed"
+    },
+    {
+      "code": "TST8",
+      "big_class": "System Device",
+      "small_class": "TV Tuner",
+      "desc": "TV Tuner Function failed"
+    }
+  ]
+}

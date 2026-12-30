@@ -1,0 +1,42 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: case_desk
+      POSTGRES_USER: case_desk
+      POSTGRES_PASSWORD: case_desk
+      # ICU root collation: list ordering matches the data's source database.
+      POSTGRES_INITDB_ARGS: "--locale-provider=icu --icu-locale=und --encoding=UTF8"
+    volumes:
+      # The demo data (case_desk_demo.sql.gz) is imported on the first start only.
+      - ./db:/docker-entrypoint-initdb.d:ro
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "case_desk", "-d", "case_desk"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+
+  app:
+    build: .
+    environment:
+      PG_HOST: db
+      PG_DATABASE: case_desk
+      PG_USERNAME: case_desk
+      PG_PASSWORD: case_desk
+      # The AI features need an OpenAI-compatible LLM server.
+      # Set these in a .env file next to this compose file (see README).
+      LLM_API_BASE: ${LLM_API_BASE:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-none}
+    extra_hosts:
+      # lets LLM_API_BASE point to a server on the Docker host: http://host.docker.internal:8000/v1
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "${CASE_DESK_PORT:-8115}:8115"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  db-data:

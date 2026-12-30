@@ -1,0 +1,708 @@
+{
+  "types": [
+    {
+      "category": "Application",
+      "name": "Customer_Hardware_Application",
+      "ticket_name": "Customer_HW_Application",
+      "desc": "客供硬體與系統的搭配,適用性，H/W應用相關問題",
+      "default_days": 10,
+      "rating": 3,
+      "ticket_names": [
+        "Customer_HW_Application"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Application",
+      "name": "Customer_Software_Application",
+      "ticket_name": "Customer_SW_Application",
+      "desc": "客戶應用程式與系統的搭配,適用性相關問題",
+      "default_days": 5,
+      "rating": 3,
+      "ticket_names": [
+        "Customer_SW_Application"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Application",
+      "name": "Function_confirmation_for_Customer_SW_HW",
+      "ticket_name": "Func_Verify_Custom_SW_HW",
+      "desc": "驗證客戶提供之軟體/OS/硬體之功能",
+      "default_days": 3,
+      "rating": 4,
+      "ticket_names": [
+        "Func_Verify_Custom_SW_HW"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "BIOS",
+      "name": "BIOS_Bug",
+      "ticket_name": "BIOS_Bug",
+      "desc": "修改 BIOS 來解決 BIOS 的錯誤",
+      "default_days": 5,
+      "rating": 3,
+      "ticket_names": [
+        "BIOS_Bug"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "BIOS",
+      "name": "BIOS_OEM_Request",
+      "ticket_name": "BIOS_OEM_Request",
+      "desc": "OEM BIOS/VGA BIOS / GOP driver request",
+      "default_days": 3,
+      "rating": 3,
+      "ticket_names": [
+        "BIOS_OEM_Request"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "BIOS",
+      "name": "BIOS_SPEC_and_Setup_Instruction",
+      "ticket_name": "BIOS_SPEC_Setup_Guidance",
+      "desc": "BIOS 設定/操作等相關說明指示包含Limitation",
+      "default_days": 2,
+      "rating": 1,
+      "ticket_names": [
+        "BIOS_SPEC_Setup_Guidance"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "BIOS",
+      "name": "Internal_BIOS_Rework_and_Test",
+      "ticket_name": "Internal_BIOS_Rework_Test",
+      "desc": "Sample / 非標品進行 BIOS 的 rework/update/test",
+      "default_days": 2,
+      "rating": 1,
+      "ticket_names": [
+        "Internal_BIOS_Rework_Test"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "FW",
+      "name": "FW_Bug",
+      "ticket_name": "FW_Bug",
+      "desc": "EC/BMC/MCU/ Other FW(ex: LAN FW) Bug",
+      "default_days": 5,
+      "rating": 3,
+      "ticket_names": [
+        "FW_Bug"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "FW",
+      "name": "EC_ESPI_OEM",
+      "ticket_name": "EC_ESPI_OEM",
+      "desc": "EC/ ESPI OEM",
+      "default_days": 3,
+      "rating": 3,
+      "ticket_names": [
+        "EC_ESPI_OEM"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "FW",
+      "name": "BMC_MCU_OEM",
+      "ticket_name": "BMC_MCU_OEM",
+      "desc": "BMC/ MCU FW OEM",
+      "default_days": 3,
+      "rating": 3,
+      "ticket_names": [
+        "BMC_MCU_OEM"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "FW",
+      "name": "Display_FW",
+      "ticket_name": "Display_FW",
+      "desc": "Display FW OEM",
+      "default_days": 3,
+      "rating": 3,
+      "ticket_names": [
+        "Display_FW"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Document",
+      "name": "Document_Error",
+      "ticket_name": "Document_Error",
+      "desc": "QIG, Manual, Report or Datasheet or Website 的文件錯誤",
+      "default_days": 2,
+      "rating": 1,
+      "ticket_names": [
+        "Document_Error"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Document",
+      "name": "Document_Request_Official",
+      "ticket_name": "Document_Request_Official",
+      "desc": "產品相關正式文件索取(QIG,Manual,Test Report, Datasheet…)",
+      "default_days": 2,
+      "rating": 1,
+      "ticket_names": [
+        "Document_Request_Official"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Document",
+      "name": "Document_Request_Special",
+      "ticket_name": "Document_Request_Special",
+      "desc": "產品相關應用等特別文件索取 (AE可能要自己寫)",
+      "default_days": 5,
+      "rating": 3,
+      "ticket_names": [
+        "Document_Request_Special"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Document",
+      "name": "Product_Spec_Hardware_information_Support",
+      "ticket_name": "Product_Spec_HW_Info",
+      "desc": "提供產品規格及H/W相關資訊(Circuit Diagram、Electrical Characteristic、SPEC、H/W Limitation)",
+      "default_days": 2,
+      "rating": 1,
+      "ticket_names": [
+        "Product_Spec_HW_Info"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "HW",
+      "name": "Hardware_Bug",
+      "ticket_name": "Hardware_Bug",
+      "desc": "客訴或驗證過程中發現Hardware運作錯誤回報處理(LED、Power Supply...)",
+      "default_days": 25,
+      "rating": 1,
+      "ticket_names": [
+        "Hardware_Bug"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "HW",
+      "name": "Hardware_Compatibility",
+      "ticket_name": "Hardware_Compatibility",
+      "desc": "硬體上與周邊設備或裝置相容性問題 (VGA Card、TV Card、…)",
+      "default_days": 15,
+      "rating": 4,
+      "ticket_names": [
+        "Hardware_Compatibility"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "HW",
+      "name": "Hardware_Function_Test",
+      "ticket_name": "Hardware_Function_Test",
+      "desc": "硬體特定功能的驗證測試(CPU,Memory, Video,…), sale by Avalue",
+      "default_days": 5,
+      "rating": 4,
+      "ticket_names": [
+        "Hardware_Function_Test"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "HW",
+      "name": "Production_issue",
+      "ticket_name": "Production_issue",
+      "desc": "生產、品質、CFQR相關問題回報",
+      "default_days": 25,
+      "rating": 1,
+      "ticket_names": [
+        "Production_issue"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "HW",
+      "name": "Quality_Analysis -1",
+      "ticket_name": "Quality_Analysis -1",
+      "desc": "協助品質問題驗證 (所需時間:  短  1<X≦3 days)",
+      "default_days": 25,
+      "rating": 3,
+      "ticket_names": [
+        "Quality_Analysis -1"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "HW",
+      "name": "Quality_Analysis -2",
+      "ticket_name": "Quality_Analysis -2",
+      "desc": "協助品質問題驗證 (所需時間:  中  3<X≦5 days)",
+      "default_days": 25,
+      "rating": 4,
+      "ticket_names": [
+        "Quality_Analysis -2"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "HW",
+      "name": "Quality_Analysis -3",
+      "ticket_name": "Quality_Analysis -3",
+      "desc": "協助品質問題驗證 (所需時間:  長  5<X days)",
+      "default_days": 25,
+      "rating": 5,
+      "ticket_names": [
+        "Quality_Analysis -3"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "RMA",
+      "name": "RMA-HW",
+      "ticket_name": "RMA-HW",
+      "desc": "處理RMA案件硬體問題",
+      "default_days": 5,
+      "rating": 5,
+      "ticket_names": [
+        "RMA-HW"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "RMA",
+      "name": "RMA-SW",
+      "ticket_name": "RMA-SW",
+      "desc": "處理RMA案件 OS/BIOS 問題",
+      "default_days": 5,
+      "rating": 5,
+      "ticket_names": [
+        "RMA-SW"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "RMA",
+      "name": "RMA-NPF",
+      "ticket_name": "RMA-NPF",
+      "desc": "處理 RMA NPF 案件問題",
+      "default_days": 10,
+      "rating": 5,
+      "ticket_names": [
+        "RMA-NPF"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "NPDP",
+      "name": "NPDP_HW_Function_Test",
+      "ticket_name": "NPDP_HW_Function_Test",
+      "desc": "硬體功能確認/測試",
+      "default_days": 5,
+      "rating": 3,
+      "ticket_names": [
+        "NPDP_HW_Function_Test"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "NPDP",
+      "name": "NPDP_Display_FW",
+      "ticket_name": "NPDP_Display_FW",
+      "desc": "Display FW修改",
+      "default_days": 3,
+      "rating": 3,
+      "ticket_names": [
+        "NPDP_Display_FW"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "NPDP",
+      "name": "BIOS_Verify_and_Approve",
+      "ticket_name": "BIOS_Verify_and_Approve",
+      "desc": "BIOS SAP / NPDP相關測試",
+      "default_days": 5,
+      "rating": 1,
+      "ticket_names": [
+        "BIOS_Verify_and_Approve"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "OPCP",
+      "name": "OPCP_HW_Function_Test",
+      "ticket_name": "OPCP_HW_Function_Test",
+      "desc": "硬體功能確認/測試",
+      "default_days": 5,
+      "rating": 3,
+      "ticket_names": [
+        "OPCP_HW_Function_Test"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "OPCP",
+      "name": "OPCP_Display_FW",
+      "ticket_name": "OPCP_Display_FW",
+      "desc": "Display FW修改",
+      "default_days": 3,
+      "rating": 3,
+      "ticket_names": [],
+      "match": null
+    },
+    {
+      "category": "OPCP",
+      "name": "BIOS_EC_Verify_and_Approve",
+      "ticket_name": "BIOS_EC_Verify_Approve",
+      "desc": "外包設計品的BIOS/EC驗證",
+      "default_days": 5,
+      "rating": 3,
+      "ticket_names": [],
+      "match": null
+    },
+    {
+      "category": "LCD",
+      "name": "LCD_Cable_Service",
+      "ticket_name": "LCD_Cable_Service",
+      "desc": "提供 Cable Mapping, 製作 LCD cable, 及 Sample",
+      "default_days": 10,
+      "rating": 2,
+      "ticket_names": [
+        "LCD_Cable_Service"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "LCD",
+      "name": "LCD_specification_check",
+      "ticket_name": "LCD_specification_check",
+      "desc": "確認 Panel Spec. 是否支援 ?",
+      "default_days": 2,
+      "rating": 1,
+      "ticket_names": [
+        "LCD_specification_check"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "LCD",
+      "name": "LCD_Support_Service",
+      "ticket_name": "LCD_Support_Service",
+      "desc": "完整的LCD Support Service 需求, 含 Panel Spec. Check, Cabling, Driving(VBIOS Adjust).",
+      "default_days": 15,
+      "rating": 5,
+      "ticket_names": [
+        "LCD_Support_Service"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Cable",
+      "name": "Special_Cable_Services",
+      "ticket_name": "Special_Cable_Services",
+      "desc": "客製化 Cable 需求,含評估,確認,Mapping 及 Sample 提供,承認(排除LCD cable以外)",
+      "default_days": 15,
+      "rating": 3,
+      "ticket_names": [
+        "Special_Cable_Services"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Linux",
+      "name": "Ubuntu_Except_Linux_image_Installation_Support",
+      "ticket_name": "Ubuntu_EXC_Image_Install",
+      "desc": "提供(Ubuntu之外) Linux 安裝及其相關設定操作說明",
+      "default_days": 5,
+      "rating": 1,
+      "ticket_names": [
+        "Linux image/Installation Support"
+      ],
+      "match": "guess"
+    },
+    {
+      "category": "Linux",
+      "name": "Ubuntu_Linux_Image_Installation_Support",
+      "ticket_name": "Ubuntu_Image_Install",
+      "desc": "提供 Linux Standard Ubuntu Image及其相關設定操作說明",
+      "default_days": 5,
+      "rating": 2,
+      "ticket_names": [
+        "Ubuntu_Image_Install"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Linux",
+      "name": "OEM_Linux_Image",
+      "ticket_name": "OEM_Linux_Image",
+      "desc": "提供客製化 OEM Linux Image",
+      "default_days": 15,
+      "rating": 3,
+      "ticket_names": [
+        "OEM_Linux_Image"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Linux",
+      "name": "Linux_Driver_Setup_Support",
+      "ticket_name": "Linux_Driver_Setup",
+      "desc": "測試/提供 Device/Chipset driver for Linux",
+      "default_days": 5,
+      "rating": 2,
+      "ticket_names": [
+        "Linux_Driver_Setup"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Linux",
+      "name": "Avalue_Driver_API_Sample_code_for_Linux",
+      "ticket_name": "Driver_API_and_SampleCode",
+      "desc": "提供/處理 AvalueIO Driver/API for Linux 相關問題與需求",
+      "default_days": 10,
+      "rating": 1,
+      "ticket_names": [
+        "Driver_API_and_SampleCode"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Linux",
+      "name": "Linux_Special_Function_Support",
+      "ticket_name": "Linux_Special_Function",
+      "desc": "提供客製化Linux setting",
+      "default_days": 10,
+      "rating": 2,
+      "ticket_names": [
+        "Linux_Special_Function"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Android",
+      "name": "Android_BSP_Source_code_support",
+      "ticket_name": "Android_BSP_Source_Code",
+      "desc": "提供Android BSP/Source code",
+      "default_days": 5,
+      "rating": 1,
+      "ticket_names": [
+        "Android_BSP_Source_Code"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Android",
+      "name": "Standard_Android_image",
+      "ticket_name": "Standard_Android_image",
+      "desc": "提供Standard Android image",
+      "default_days": 5,
+      "rating": 1,
+      "ticket_names": [
+        "Standard_Android_image"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Android",
+      "name": "Android_Image_Installation_Support",
+      "ticket_name": "Android_Image_Install",
+      "desc": "提供Android image相關設定操作說明",
+      "default_days": 5,
+      "rating": 2,
+      "ticket_names": [
+        "Android_Image_Install"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Android",
+      "name": "Android_Special_Function_Support",
+      "ticket_name": "Android_Special_Function",
+      "desc": "提供客製化Android setting",
+      "default_days": 10,
+      "rating": 2,
+      "ticket_names": [
+        "Android_Special_Function"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Android",
+      "name": "Android_Test",
+      "ticket_name": "Android_Test",
+      "desc": "Product I/O function Test",
+      "default_days": 5,
+      "rating": 3,
+      "ticket_names": [
+        "Android_Test"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Android",
+      "name": "OEM_Android_Image",
+      "ticket_name": "OEM_Android_Image",
+      "desc": "提供客製化 Android image",
+      "default_days": 15,
+      "rating": 3,
+      "ticket_names": [
+        "OEM_Android_Image"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Windows",
+      "name": "Build_Standard_Windows_image",
+      "ticket_name": "Build_STD_Windows_image",
+      "desc": "提供標準化 Windows image",
+      "default_days": 5,
+      "rating": 3,
+      "ticket_names": [
+        "Build_STD_Windows_image"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Windows",
+      "name": "Build_Custom_Windows_Image",
+      "ticket_name": "Build_CustomWindows_image",
+      "desc": "提供客製化 Windows image",
+      "default_days": 5,
+      "rating": 4,
+      "ticket_names": [
+        "Build_CustomWindows_image"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Windows",
+      "name": "Windows_Embedded_Standard_OS_Image_Request",
+      "ticket_name": "Win_EMBD_STD_OS_Request",
+      "desc": "Windows Embedded Standard series OS Image Request",
+      "default_days": 5,
+      "rating": 1,
+      "ticket_names": [
+        "Win_EMBD_STD_OS_Request"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Windows",
+      "name": "Windows_Embedded_Custom_OS_Image_Request",
+      "ticket_name": "Win_EMBD_CUST_OS_Request",
+      "desc": "Windows Embedded series 客製化 OS Image Request",
+      "default_days": 5,
+      "rating": 3,
+      "ticket_names": [
+        "Win_EMBD_CUST_OS_Request"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Windows",
+      "name": "客供image_approve",
+      "ticket_name": "Customer_Image_Approve",
+      "desc": "客供image approve request",
+      "default_days": 5,
+      "rating": 1,
+      "ticket_names": [
+        "Customer_Image_Approve"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Windows",
+      "name": "Windows_OS_Instruction",
+      "ticket_name": "Windows_OS_Instruction",
+      "desc": "Windows OS 系列的相關操作說明",
+      "default_days": 3,
+      "rating": 1,
+      "ticket_names": [
+        "Windows_OS_Instruction"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Windows",
+      "name": "Pre-Install_OS_and_Verification",
+      "ticket_name": "Pre-Install_OS_and_Verify",
+      "desc": "進行 Pre-Install OS 作業與測試(Windows OPK/POSReady)",
+      "default_days": 5,
+      "rating": 2,
+      "ticket_names": [
+        "Pre-Install_OS_and_Verify"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Windows",
+      "name": "Windows_Driver_Request",
+      "ticket_name": "Windows_Driver_Request",
+      "desc": "Product Chipset driver request (not include Avalue Driver/API)",
+      "default_days": 2,
+      "rating": 1,
+      "ticket_names": [
+        "Windows_Driver_Request"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Windows",
+      "name": "Others",
+      "ticket_name": "Others",
+      "desc": "CE/XPE 相關問題及需求",
+      "default_days": 5,
+      "rating": 2,
+      "ticket_names": [
+        "Others"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Windows API/AP",
+      "name": "OEM_Windows_APP",
+      "ticket_name": "OEM_Windows_APP",
+      "desc": "OEM Windows 程式",
+      "default_days": 5,
+      "rating": 3,
+      "ticket_names": [
+        "OEM_Windows_APP"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Windows API/AP",
+      "name": "Standard_Windows_APP",
+      "ticket_name": "Standard_Windows_APP",
+      "desc": "Standard Windows 程式",
+      "default_days": 5,
+      "rating": 3,
+      "ticket_names": [
+        "Standard_Windows_APP"
+      ],
+      "match": "same"
+    },
+    {
+      "category": "Windows API/AP",
+      "name": "Avalue_Driver_API_Request",
+      "ticket_name": "Avalue_Driver_API_Request",
+      "desc": "提供,處理 AvalueIO Driver/API for Windows 相關問題與需求",
+      "default_days": 5,
+      "rating": 1,
+      "ticket_names": [
+        "Avalue_Driver_API_Request"
+      ],
+      "match": "same"
+    }
+  ]
+}
